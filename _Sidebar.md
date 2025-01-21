@@ -2,5 +2,5 @@
 
 ## Rules
 - [깃 커밋 컨벤션](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/pinIt/wiki/%EC%BB%A4%EB%B0%8B-%EB%A9%94%EC%84%B8%EC%A7%80-%EC%BB%A8%EB%B2%A4%EC%85%98)
-- [Branch Convention](url)
+- [Branch Convention](https://github.com/FRONT-END-BOOTCAMP-PLUS-3/pinIt/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [Coding Convention](url)
