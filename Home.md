@@ -32,4 +32,3 @@ Welcome to the Pin!t wiki!
 
 - [제품 백로그(요구 사항 분석서)](url)
 - [DB 모델링](url)
-- [Convention](url)
